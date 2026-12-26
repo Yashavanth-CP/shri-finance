@@ -497,6 +497,18 @@ footer{background:var(--secondary);padding:3rem 4rem 2rem}
 .ss-lbl{font-family:'Inter',sans-serif;font-size:.85rem;font-weight:700;color:#fff;white-space:nowrap;max-width:0;overflow:hidden;transition:max-width .28s cubic-bezier(.4,0,.2,1),margin .28s;letter-spacing:.04em}
 .ss-btn:hover{width:140px;padding:0 14px;gap:10px}.ss-btn:hover .ss-lbl{max-width:120px;margin-left:2px}
 @media(max-width:600px){.social-sidebar{display:none}}
+/* Reform submenu */
+.menu-bar nav .sub-wrap{position:relative;display:flex}
+.menu-bar nav .sub-menu{position:absolute;top:100%;left:0;min-width:240px;background:#fff;border:1px solid var(--border);box-shadow:0 8px 24px rgba(13,50,77,.15);visibility:hidden;opacity:0;transition:opacity .15s}
+.menu-bar nav .sub-wrap:hover .sub-menu,.menu-bar nav .sub-wrap:focus-within .sub-menu{visibility:visible;opacity:1}
+.menu-bar nav .sub-menu a{height:auto;padding:.85rem 1.1rem;letter-spacing:.02em;text-transform:none;font-size:.9rem}
+.menu-bar nav .sub-menu a::after{display:none}
+.menu-bar nav .sub-menu a:hover{background:var(--light)}
+.mob-nav a.mob-sub{padding-left:3.2rem;text-transform:none;letter-spacing:.02em;font-weight:500}
+/* Fit the seven-item menu on laptops and tablets */
+@media(min-width:901px) and (max-width:1480px){.menu-bar{padding:0 1.2rem}.menu-bar nav a{padding:0 .7rem;font-size:.78rem;letter-spacing:.04em}}
+@media(min-width:901px) and (max-width:1200px){.menu-bar .cta-btn{display:none}.menu-bar nav a{padding:0 .5rem}}
+@media(min-width:901px){.menu-bar nav .sub-menu a{padding:.85rem 1.1rem;font-size:.9rem;letter-spacing:.02em}}
 </style>
 </head>
 <body>
@@ -509,6 +521,8 @@ footer{background:var(--secondary);padding:3rem 4rem 2rem}
     <a href="#about"    class="nl">About Us</a>
     <a href="#services" class="nl">Services</a>
     <a href="retirement.html" class="nl">Pension Plan</a>
+    <div class="sub-wrap"><a href="pension-reform.html" class="nl">2027 Reform</a>
+      <div class="sub-menu"><a href="pension-reform.html">Overview and calculator</a><a href="pension-reform.html#providers">Compare providers</a><a href="avd-questions.html">Questions from expats</a></div></div>
     <a href="#kids"     class="nl">Children&#39;s Plan</a>
     <a href="#career"   class="nl">Career &amp; Contact</a>
   </nav>
@@ -520,6 +534,9 @@ footer{background:var(--secondary);padding:3rem 4rem 2rem}
   <a href="#about"    onclick="closeMenu()">About Us</a>
   <a href="#services" onclick="closeMenu()">Services</a>
   <a href="retirement.html" onclick="closeMenu()">Pension Plan</a>
+  <a href="pension-reform.html" onclick="closeMenu()">2027 Reform</a>
+  <a href="pension-reform.html#providers" class="mob-sub" onclick="closeMenu()">Compare providers</a>
+  <a href="avd-questions.html" class="mob-sub" onclick="closeMenu()">Questions from expats</a>
   <a href="#kids"     onclick="closeMenu()">Children's Investment Plan</a>
   <a href="#career"   onclick="closeMenu()">Career &amp; Contact</a>
 </div>
@@ -534,7 +551,6 @@ footer{background:var(--secondary);padding:3rem 4rem 2rem}
       <h1 class="hero-title">Your Future.<span class="accent-line">Our Commitment.</span>Your Path.</h1>
       <p class="hero-sub">Shri Finance offers personalised investment planning, retirement solutions and comprehensive insurance &#8212; helping you build lasting wealth and lasting security for your family.</p>
       <div class="hero-btns">
-        <button class="btn-white" onclick="window.open('https://calendly.com/contact-shrifinance/new-meeting','_blank')">Book a Free Consultation</button>
         <a href="#services" class="btn-ghost-w">Explore Services</a>
       </div>
       <div class="hero-stats">
@@ -739,9 +755,8 @@ footer{background:var(--secondary);padding:3rem 4rem 2rem}
     </div>
   </div>
   <div class="kids-cta-strip reveal">
-    <h3>&#128161; Get a free, no-obligation consultation and start building your child&#39;s future today.</h3>
+    <h3>&#128161; Start building your child&#39;s future today.</h3>
     <p>Join 200+ families who trust Shri Finance to protect and grow their children&#39;s financial future. Every journey begins with a single step &#8212; take yours today.</p>
-    <button class="btn-green" onclick="window.open('https://calendly.com/contact-shrifinance/new-meeting','_blank')">Book Free Consultation &#8594;</button>
   </div>
 </section>
 
@@ -899,6 +914,8 @@ footer{background:var(--secondary);padding:3rem 4rem 2rem}
         <li><a href="#services">Investment Planning</a></li>
         <li><a href="#services">Wealth Management</a></li>
         <li><a href="retirement.html">Retirement Planning</a></li>
+        <li><a href="pension-reform.html">2027 Pension Reform</a></li>
+        <li><a href="avd-questions.html">Pension Depot Questions</a></li>
         <li><a href="#services">Health Insurance</a></li>
         <li><a href="#kids">Children's Plans</a></li>
       </ul>

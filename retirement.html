@@ -279,6 +279,19 @@ footer{background:#0d324d;color:rgba(255,255,255,.6);padding:4rem 4rem 2.5rem}
 .pgap-chart-outer{width:100%;border-radius:4px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,.15);border:1px solid var(--border)}
 .pgap-svg{width:100%;height:auto;display:block}
 .pgap-caption{font-size:.73rem;color:var(--muted);text-align:center;font-style:italic;margin-top:.3rem}
+/* Reform submenu */
+.menu-bar nav .sub-wrap{position:relative;display:flex}
+.menu-bar nav .sub-menu{position:absolute;top:100%;left:0;min-width:240px;background:#fff;border:1px solid var(--border);box-shadow:0 8px 24px rgba(13,50,77,.15);visibility:hidden;opacity:0;transition:opacity .15s}
+.menu-bar nav .sub-wrap:hover .sub-menu,.menu-bar nav .sub-wrap:focus-within .sub-menu{visibility:visible;opacity:1}
+.menu-bar nav .sub-menu a{height:auto;padding:.85rem 1.1rem;letter-spacing:.02em;text-transform:none;font-size:.9rem}
+.menu-bar nav .sub-menu a::after{display:none}
+.menu-bar nav .sub-menu a:hover{background:var(--light)}
+.mob-nav a.mob-sub{padding-left:3.2rem;text-transform:none;letter-spacing:.02em;font-weight:500}
+/* Fit the seven-item menu on laptops and tablets */
+@media(min-width:901px) and (max-width:1480px){.menu-bar{padding:0 1.2rem}.menu-bar nav a{padding:0 .7rem;font-size:.78rem;letter-spacing:.04em}}
+@media(min-width:901px) and (max-width:1200px){.menu-bar .cta-btn{display:none}.menu-bar nav a{padding:0 .5rem}}
+@media(max-width:900px){.menu-bar .cta-btn{display:none}}
+@media(min-width:901px){.menu-bar nav .sub-menu a{padding:.85rem 1.1rem;font-size:.9rem;letter-spacing:.02em}}
 </style>
 </head>
 <body>
@@ -291,6 +304,8 @@ footer{background:#0d324d;color:rgba(255,255,255,.6);padding:4rem 4rem 2.5rem}
     <a href="index.html#about">About Us</a>
     <a href="index.html#services">Services</a>
     <a href="retirement.html" class="active">Pension Plan</a>
+    <div class="sub-wrap"><a href="pension-reform.html">2027 Reform</a>
+      <div class="sub-menu"><a href="pension-reform.html">Overview and calculator</a><a href="pension-reform.html#providers">Compare providers</a><a href="avd-questions.html">Questions from expats</a></div></div>
     <a href="index.html#kids">Children&#39;s Plan</a>
     <a href="index.html#career">Career &amp; Contact</a>
   </nav>
@@ -302,6 +317,9 @@ footer{background:#0d324d;color:rgba(255,255,255,.6);padding:4rem 4rem 2.5rem}
   <a href="index.html#about"    onclick="closeMenu()">About Us</a>
   <a href="index.html#services" onclick="closeMenu()">Services</a>
   <a href="retirement.html"     onclick="closeMenu()">Pension Plan</a>
+  <a href="pension-reform.html" onclick="closeMenu()">2027 Reform</a>
+  <a href="pension-reform.html#providers" class="mob-sub" onclick="closeMenu()">Compare providers</a>
+  <a href="avd-questions.html" class="mob-sub" onclick="closeMenu()">Questions from expats</a>
   <a href="index.html#kids"     onclick="closeMenu()">Children&#39;s Investment Plan</a>
   <a href="index.html#career"   onclick="closeMenu()">Career &amp; Contact</a>
 </div>
@@ -317,7 +335,6 @@ footer{background:#0d324d;color:rgba(255,255,255,.6);padding:4rem 4rem 2.5rem}
       <h1 class="ret-hero-title">Invest Smartly<span class="accent-line">for Retirement</span></h1>
       <p class="ret-hero-sub">Private retirement planning is crucial. With Shri Finance&#8217;s retirement investment solutions, you benefit from capital market opportunities and secure attractive returns &#8212; even in low-interest environments.</p>
       <div class="ret-hero-btns">
-        <button class="btn-white" onclick="window.open('https://calendly.com/contact-shrifinance/new-meeting','_blank')">Book Free Consultation</button>
         <a href="index.html#services" class="btn-ghost-w">&#8592; Back to Services</a>
       </div>
       <div class="ret-hero-stats">
@@ -584,8 +601,8 @@ footer{background:#0d324d;color:rgba(255,255,255,.6);padding:4rem 4rem 2.5rem}
     <div class="step-card reveal">
       <div class="step-num">1</div>
       <span class="step-ico">&#129309;</span>
-      <h4>Free Consultation</h4>
-      <p>A no-obligation conversation to understand your goals, current savings, retirement timeline and risk comfort level.</p>
+      <h4>First Consultation</h4>
+      <p>A conversation to understand your goals, current savings, retirement timeline and risk comfort level.</p>
     </div>
     <div class="step-card reveal d1">
       <div class="step-num">2</div>
@@ -656,10 +673,9 @@ footer{background:#0d324d;color:rgba(255,255,255,.6);padding:4rem 4rem 2.5rem}
 <div class="cta-strip">
   <div>
     <h2>Ready to Secure Your <em>Retirement</em>?</h2>
-    <p class="cta-strip-sub">Book a free consultation and get a personalised retirement projection in 30 minutes.</p>
+    <p class="cta-strip-sub">Explore our services and start planning early.</p>
   </div>
   <div class="cta-strip-btns">
-    <button class="btn-white" onclick="window.open('https://calendly.com/contact-shrifinance/new-meeting','_blank')">Book Free Consultation</button>
     <a href="index.html#services" class="btn-strip-back">&#8592; Back to Services</a>
   </div>
 </div>
@@ -681,6 +697,8 @@ footer{background:#0d324d;color:rgba(255,255,255,.6);padding:4rem 4rem 2.5rem}
         <li><a href="index.html#services">Investment Planning</a></li>
         <li><a href="index.html#services">Wealth Management</a></li>
         <li><a href="retirement.html">Retirement Planning</a></li>
+        <li><a href="pension-reform.html">2027 Pension Reform</a></li>
+        <li><a href="avd-questions.html">Pension Depot Questions</a></li>
         <li><a href="index.html#services">Health Insurance</a></li>
         <li><a href="index.html#kids">Children&#39;s Plans</a></li>
       </ul>

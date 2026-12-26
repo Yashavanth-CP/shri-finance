@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Germany's 2027 Private Pension Reform – Shri Finance</title>
+<meta name="description" content="Germany's new subsidised private pension from 1 January 2027, explained in English: up to €540 basic allowance, up to €300 per child, costs, tax rules and a free calculator.">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --primary:#1b8391;--primary-dk:#14626d;--primary-lt:#5a989d;
+  --secondary:#0d324d;--secondary-lt:#2c455d;
+  --peach:#ed865f;--mustard:#ffc737;
+  --success:#62bb96;--info:#3bb9cb;--error:#e27265;
+  --white:#ffffff;--off-white:#fbfbfb;--light:#f7f7f7;--grey:#d4d4d4;
+  --text:#0d324d;--muted:#567083;--border:rgba(13,50,77,0.13);
+  --NAV:0px;--BAR:60px;--TOTAL:60px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--white);color:var(--text);overflow-x:hidden}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:#f0f0f0}::-webkit-scrollbar-thumb{background:var(--secondary);border-radius:3px}
+
+/* ══════════════════════
+   TOP BAR — identical to index
+══════════════════════ */
+.top-bar{display:none!important}
+.tb-left{display:flex;align-items:center;gap:1.5rem}
+.tb-left a{font-size:.85rem;color:rgba(255,255,255,.78);text-decoration:none;display:flex;align-items:center;gap:.35rem;transition:color .2s}
+.tb-left a:hover{color:#fff}
+.tb-sep{color:rgba(255,255,255,.2)}
+.logo-link{display:flex;align-items:center;text-decoration:none;padding:4px 0}
+.logo-link img{height:38px;max-width:150px;width:auto;object-fit:contain;display:block}
+.tb-right{display:flex;align-items:center;gap:1rem}
+.tb-right a[href*="facebook"],.tb-right a[href*="instagram"]{color:rgba(255,255,255,.75);text-decoration:none;display:flex;align-items:center;gap:.35rem;font-size:.85rem}
+.cta-btn{background:var(--primary);color:#fff;padding:.46rem 1.3rem;font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;white-space:nowrap;transition:background .2s,transform .15s;border-radius:4px;border:none;cursor:pointer;font-family:'Inter',sans-serif}
+.cta-btn:hover{background:var(--primary-dk);transform:translateY(-1px)}
+
+/* ══════════════════════
+   MENU BAR — identical to index
+══════════════════════ */
+.menu-bar{position:fixed;top:var(--NAV);left:0;right:0;z-index:299;height:var(--BAR);background:#fff;border-bottom:2px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 2rem;box-shadow:0 2px 10px rgba(13,50,77,.06)}
+.menu-bar nav{display:flex;align-items:stretch;margin:0 auto}
+.menu-bar nav a{display:flex;align-items:center;height:var(--BAR);padding:0 1.4rem;font-size:.85rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--secondary);text-decoration:none;white-space:nowrap;position:relative;transition:color .2s}
+.menu-bar nav a::after{content:'';position:absolute;bottom:-2px;left:0;right:0;height:3px;background:var(--primary);transform:scaleX(0);transform-origin:left;transition:transform .28s}
+.menu-bar nav a:hover,.menu-bar nav a.active{color:var(--primary)}
+.menu-bar nav a:hover::after,.menu-bar nav a.active::after{transform:scaleX(1)}
+.ham{display:none;flex-direction:column;gap:5px;cursor:pointer;position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);padding:6px}
+.ham span{width:24px;height:2px;background:var(--secondary);display:block;border-radius:2px;transition:background .2s}
+.mob-nav{display:none;position:fixed;top:var(--TOTAL);left:0;right:0;background:var(--white);z-index:298;flex-direction:column;border-bottom:2px solid var(--secondary);box-shadow:0 8px 24px rgba(0,0,0,.1)}
+.mob-nav.open{display:flex}
+.mob-nav a{padding:.9rem 2rem;font-size:.88rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--secondary);text-decoration:none;border-bottom:1px solid rgba(0,0,0,.06);transition:background .2s,color .2s}
+.mob-nav a:hover{background:var(--light);color:var(--secondary)}
+
+/* ══════════════════════
+   SHARED UTILITIES
+══════════════════════ */
+.lbl{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--secondary);margin-bottom:.7rem;font-weight:600}
+.lbl::before{content:'— '}
+h2{font-family:'Inter',sans-serif;font-size:clamp(1.9rem,3vw,2.7rem);font-weight:400;line-height:1.2;color:var(--text);margin-bottom:1rem}
+h2 em{font-style:italic;color:var(--primary)}
+h3{font-family:'Inter',sans-serif;font-size:1.15rem;font-weight:700;color:var(--text);margin-bottom:.5rem}
+.divider{width:50px;height:3px;background:var(--secondary);margin:1rem 0 1.4rem;border-radius:2px}
+.body-txt{font-size:1.05rem;line-height:1.85;color:var(--muted);font-weight:300;max-width:580px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+
+/* ══════════════════════
+   BREADCRUMB
+══════════════════════ */
+.breadcrumb{padding:.75rem 4rem;padding-top:calc(var(--TOTAL) + .75rem);background:var(--off-white);font-size:.85rem;color:var(--muted);display:flex;align-items:center;gap:.5rem;border-bottom:1px solid var(--border)}
+.breadcrumb a{color:var(--secondary);text-decoration:none;font-weight:600;transition:color .2s}
+.breadcrumb a:hover{color:var(--primary)}
+.breadcrumb .sep{color:var(--muted);opacity:.5}
+.breadcrumb .current{color:var(--primary);font-weight:700}
+
+/* ══════════════════════
+   ADVANTAGES GRID
+══════════════════════ */
+.section-pad{padding:5rem 6rem;background:var(--white)}
+.section-pad-alt{padding:5rem 6rem;background:var(--off-white)}
+.adv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.5rem}
+.adv-card{background:var(--white);border:1.5px solid var(--border);border-radius:4px;padding:1.8rem 1.6rem;position:relative;overflow:hidden;transition:border-color .25s,box-shadow .25s,transform .2s}
+.adv-card:hover{border-color:var(--primary);box-shadow:0 4px 15px rgba(0,0,0,.15);transform:translateY(-3px)}
+.adv-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--primary);border-radius:4px 4px 0 0;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.adv-card:hover::before{transform:scaleX(1)}
+.adv-icon{font-size:1.8rem;margin-bottom:.9rem;display:block}
+.adv-card h3{font-size:1.05rem;font-weight:700;color:var(--text);margin-bottom:.45rem;font-family:'Inter',sans-serif}
+.adv-card p{font-size:.95rem;line-height:1.68;color:var(--muted);font-weight:300}
+
+/* ══════════════════════
+   COMPARISON TABLE
+══════════════════════ */
+.compare-table{width:100%;border-collapse:collapse;margin-top:2.5rem;border-radius:4px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,.15)}
+.compare-table th{background:var(--secondary);color:#fff;padding:1rem 1.5rem;font-size:.85rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-align:left}
+.compare-table th:first-child{border-radius:0}
+.compare-table td{padding:.9rem 1.5rem;font-size:1rem;color:var(--muted);border-bottom:1px solid var(--border);font-weight:300;background:var(--white)}
+.compare-table tr:last-child td{border-bottom:none}
+.compare-table tr:hover td{background:var(--light)}
+.compare-table td:first-child{color:var(--text);font-weight:600}
+.compare-table td:nth-child(2){color:var(--text);font-weight:500}
+.check{color:var(--primary);font-weight:700}
+.cross{color:var(--error)}
+
+/* ══════════════════════
+   CTA STRIP
+══════════════════════ */
+.cta-strip{background:var(--secondary);padding:4.5rem 6rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:2rem}
+.cta-strip h2{font-family:'Inter',sans-serif;font-size:clamp(1.6rem,2.5vw,2.2rem);font-weight:400;color:#fff;margin:0;line-height:1.25}
+.cta-strip h2 em{font-style:italic;color:var(--peach)}
+.cta-strip-sub{font-size:1rem;color:rgba(255,255,255,.6);margin-top:.5rem;font-weight:300}
+.cta-strip-btns{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.btn-strip-back{display:inline-flex;align-items:center;gap:.4rem;border:2px solid rgba(255,255,255,.45);color:#fff;padding:.82rem 1.6rem;font-size:.9rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;border-radius:4px;transition:background .2s,border-color .2s}
+.btn-strip-back:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.75)}
+
+/* ══════════════════════
+   FOOTER — identical to index
+══════════════════════ */
+footer{background:#0d324d;color:rgba(255,255,255,.6);padding:4rem 4rem 2.5rem}
+.ft-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:2.5rem;position:relative;z-index:1}
+.ft-logo{margin-bottom:.9rem}
+.ft-logo img{height:52px;width:auto;object-fit:contain}
+.ft-q{font-family:'Inter',sans-serif;font-style:italic;font-size:1.05rem;color:rgba(255,255,255,.6);line-height:1.65;margin-bottom:1.3rem}
+.socials{display:flex;gap:.65rem}
+.soc{width:34px;height:34px;border:1px solid rgba(255,255,255,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.85rem;color:rgba(255,255,255,.6);text-decoration:none;transition:border-color .2s,color .2s}
+.soc:hover{border-color:var(--peach);color:var(--peach)}
+.ft-col h4{font-size:.85rem;letter-spacing:.15em;text-transform:uppercase;color:var(--peach);margin-bottom:1rem;font-weight:700}
+.ft-col ul{list-style:none}
+.ft-col li{margin-bottom:.48rem}
+.ft-col a{font-size:.95rem;color:rgba(255,255,255,.6);text-decoration:none;transition:color .2s}
+.ft-col a:hover{color:#fff}
+.ft-bot{border-top:1px solid rgba(255,255,255,.1);padding-top:1.4rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.8rem}
+.ft-copy{font-size:.85rem;color:rgba(255,255,255,.45)}
+.ft-leg{display:flex;gap:1.3rem}
+.ft-leg a{font-size:.85rem;color:rgba(255,255,255,.45);text-decoration:none;transition:color .2s}
+.ft-leg a:hover{color:rgba(255,255,255,.8)}
+
+/* ══════════════════════
+   SOCIAL SIDEBAR — identical to index
+══════════════════════ */
+.social-sidebar{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:500;display:flex;flex-direction:column;border-radius:4px 0 0 4px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,.15)}
+.ss-btn{display:flex;align-items:center;justify-content:center;width:46px;height:48px;text-decoration:none;transition:width .3s cubic-bezier(.4,0,.2,1);overflow:hidden;gap:0}
+.ss-btn.fb{background:#1877f2}.ss-btn.ig{background:linear-gradient(160deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%)}
+.ss-btn svg{width:22px;height:22px;flex-shrink:0}
+.ss-btn.fb svg{fill:#fff}
+.ss-btn:hover{width:140px;padding:0 14px;gap:10px}.ss-btn:hover .ss-lbl{max-width:120px;margin-left:2px}
+.ss-lbl{font-family:'Inter',sans-serif;font-size:.85rem;font-weight:700;color:#fff;white-space:nowrap;max-width:0;overflow:hidden;transition:max-width .28s cubic-bezier(.4,0,.2,1),margin .28s;letter-spacing:.04em}
+
+/* ══════════════════════
+   RESPONSIVE — TABLET
+══════════════════════ */
+@media(max-width:1100px){.ft-grid{grid-template-columns:1fr 1fr}}
+
+@media(max-width:900px){
+  :root{--NAV:0px;--BAR:46px;--TOTAL:46px}
+  .top-bar{padding:0 1rem}
+  .tb-left a:not(:last-child),.tb-sep{display:none}
+  .menu-bar nav{display:none}
+  .ham{display:flex}
+  .breadcrumb{padding:.7rem 1.5rem;padding-top:calc(var(--TOTAL) + .7rem)}
+  .section-pad,.section-pad-alt{padding:4rem 1.5rem}
+  .adv-grid{grid-template-columns:1fr 1fr}
+  .compare-table th,.compare-table td{padding:.7rem 1rem;font-size:.8rem}
+  .cta-strip{padding:3rem 1.5rem;flex-direction:column;align-items:flex-start}
+  .ft-grid{grid-template-columns:1fr;gap:2rem}
+  .ft-bot{flex-direction:column;text-align:center}
+  footer{padding:2.5rem 1.5rem 1.5rem}
+}
+
+/* ══════════════════════
+   RESPONSIVE — MOBILE
+══════════════════════ */
+@media(max-width:600px){
+  :root{--NAV:0px;--BAR:44px;--TOTAL:44px}
+  .top-bar{padding:0 .8rem}
+  .tb-left{display:none}
+  .logo-link img{height:32px;max-width:120px}
+  .cta-btn{font-size:.62rem;padding:.35rem .8rem;letter-spacing:.06em}
+  .breadcrumb{padding:.6rem 1.2rem;padding-top:calc(var(--TOTAL) + .6rem);font-size:.7rem}
+  .btn-white,.btn-ghost-w{width:100%;text-align:center;justify-content:center}
+  .adv-grid{grid-template-columns:1fr}
+  .compare-table{font-size:.75rem}
+  .compare-table th,.compare-table td{padding:.6rem .75rem}
+
+  .social-sidebar{display:none}
+}
+
+.btn-white{display:inline-block;background:#fff;color:var(--secondary);padding:.9rem 2rem;font-size:.92rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;border-radius:4px;transition:background .2s,transform .15s,box-shadow .2s;box-shadow:0 4px 15px rgba(0,0,0,.15);border:none;cursor:pointer;font-family:'Inter',sans-serif}
+.btn-white:hover{background:var(--light);transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,0,0,.22)}
+.btn-blue{display:inline-block;background:var(--primary);color:#fff;padding:.85rem 2rem;font-size:.92rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-radius:4px;transition:background .25s,transform .2s;border:none;cursor:pointer;font-family:'Inter',sans-serif}
+.btn-blue:hover{background:var(--primary-dk);transform:translateY(-2px)}
+
+/* ══════════════════════
+   PENSION REFORM PAGE
+══════════════════════ */
+[id]{scroll-margin-top:calc(var(--TOTAL) + 1rem)}
+:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+sup a{color:inherit;text-decoration:none}
+.rf-hero{display:grid;grid-template-columns:1fr 1fr;min-height:min(680px,100vh);padding-top:var(--TOTAL);background:var(--secondary)}
+.rf-hero-txt{padding:4rem 3rem 4rem 6rem;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.rf-kicker{font-size:.95rem;font-weight:600;color:rgba(255,255,255,.8);margin-bottom:.8rem}
+.rf-hero h1{font-size:clamp(2.1rem,3.7vw,3.4rem);font-weight:800;line-height:1.12;letter-spacing:-.02em;color:#fff;text-wrap:balance}
+.rf-hero h1 em{color:var(--peach)}
+.rf-checks{list-style:none;margin:1.8rem 0 2.2rem;display:grid;gap:.75rem}
+.rf-checks li{display:flex;gap:.7rem;color:rgba(255,255,255,.92);font-size:1.05rem;line-height:1.5}
+.rf-checks li::before{content:'✓';flex:none;width:1.45rem;height:1.45rem;border-radius:50%;background:var(--primary);color:#fff;font-size:.8rem;font-weight:700;display:grid;place-items:center}
+.rf-btns{display:flex;flex-wrap:wrap;gap:1rem}
+.rf-hero-img{position:relative;overflow:hidden}
+.rf-hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 60%}
+
+.calc-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:4rem;align-items:center;margin-top:2.5rem}
+.calc-eg h3{margin-bottom:.4rem}
+.calc-eg p{color:var(--muted);line-height:1.65;font-size:1rem}
+.donut{display:block;width:100%;max-width:300px;margin:1.6rem auto}
+.key{list-style:none;display:grid;gap:.6rem;max-width:340px;margin:0 auto}
+.key li,.c-rows li{display:flex;align-items:center;gap:.65rem;font-size:.98rem}
+.key b,.c-rows b{margin-left:auto;font-variant-numeric:tabular-nums}
+.sw{width:.75rem;height:.75rem;border-radius:3px;flex:none}
+.calc{background:#fff;border-radius:12px;box-shadow:0 4px 24px rgba(13,50,77,.12);padding:2.6rem;display:grid;gap:1.4rem;color:var(--text)}
+.c-line{display:flex;align-items:center;justify-content:space-between;gap:1rem;font-weight:700}
+.c-box{display:flex;align-items:center;justify-content:center;gap:.1rem;background:var(--light);border:1px solid var(--grey);border-radius:8px;height:46px;min-width:84px;padding:0 .7rem;font-size:1.15rem}
+.c-box:focus-within{outline:2px solid var(--primary)}
+.c-box input{font:inherit;color:inherit;border:0;background:none;outline:none;text-align:center;padding:0}
+.calc input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:12px;border-radius:99px;cursor:pointer;background:#cfe4e6}
+.calc input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:#fff;border:2px solid var(--primary);box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.calc input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:2px solid var(--primary);box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.c-ends{display:flex;justify-content:space-between;font-size:.82rem;color:var(--muted);margin-top:.7rem}
+.c-step{display:flex;align-items:center;gap:.5rem}
+.c-step button{width:40px;height:40px;border-radius:50%;border:1px solid var(--grey);background:var(--light);font:600 1.25rem/1 'Inter',sans-serif;color:var(--text);cursor:pointer}
+.c-step button:hover:not(:disabled){background:#cfe4e6}
+.c-step button:disabled{opacity:.4;cursor:default}
+.c-step output{width:1.6rem;text-align:center}
+.calc hr{border:0;border-top:1px dashed var(--grey)}
+.c-total{font-size:2rem;font-weight:800;font-variant-numeric:tabular-nums}
+.c-bar{display:flex;height:14px;border-radius:99px;overflow:hidden;background:var(--light)}
+.c-rows{list-style:none;display:grid;gap:.6rem}
+.c-state{background:#e3f3f4;color:var(--primary-dk);border-radius:8px;padding:.9rem 1rem;text-align:center;font-weight:700}
+.c-sum{font-size:.95rem;line-height:1.65;color:var(--muted);text-align:center}
+.c-sum strong{color:var(--text)}
+
+.rf-lead{max-width:680px}
+.adv-card .amt{font-size:1.7rem;font-weight:800;color:var(--primary);margin-bottom:.5rem;line-height:1.2}
+.tbl{overflow-x:auto;margin-top:2.2rem;box-shadow:0 4px 15px rgba(0,0,0,.12)}
+.tbl .compare-table{margin:0;box-shadow:none;min-width:620px}
+.tbl .compare-table th{letter-spacing:.03em;text-transform:none;font-size:.92rem}
+.tbl .compare-table td{line-height:1.55;font-weight:400}
+.tbl .wrap{min-width:0}
+.num td:not(:first-child),.num th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+.tbl caption{caption-side:bottom;text-align:left;padding:.9rem 1.5rem;font-size:.86rem;line-height:1.6;color:var(--muted);background:#fff;border-top:1px solid var(--border)}
+.sub{margin-top:3.2rem;font-size:1.35rem}
+.note{margin-top:2rem;background:#fff6dd;border:1px solid #f1d58a;border-radius:8px;padding:1.2rem 1.4rem;line-height:1.65;font-size:.98rem;max-width:860px}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:2.2rem}
+.who ul,.faq ul{padding-left:1.2rem;color:var(--muted);line-height:1.65;display:grid;gap:.5rem}
+.who li::marker,.faq li::marker{color:var(--primary)}
+.faq{max-width:860px;margin-top:2rem;border-top:1px solid var(--border)}
+.faq details{border-bottom:1px solid var(--border)}
+.faq summary{list-style:none;cursor:pointer;padding:1.2rem 0;font-weight:700;font-size:1.05rem;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-size:1.4rem;line-height:1;color:var(--primary)}
+.faq details[open] summary::after{content:'–'}
+.faq .ans{padding:0 2rem 1.4rem 0;display:grid;gap:.8rem;color:var(--muted);line-height:1.7}
+.ans strong{color:var(--text)}
+.src{font-size:.88rem;line-height:1.7;color:var(--muted);max-width:900px}
+.src h2{font-size:1.2rem;font-weight:700}
+.src ol,.src ul{padding-left:1.3rem;margin-bottom:1.2rem}
+.src a,.ans a,.note a{color:var(--primary-dk)}
+.src p{margin-top:.7rem}
+.ft-small{border-top:1px solid rgba(255,255,255,.15);padding:1.4rem 0 1.2rem;font-size:.78rem;line-height:1.65;color:rgba(255,255,255,.75)}
+.ft-small p+p{margin-top:.5rem}.ft-small a{color:#fff}
+.prov{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;margin-top:2rem}
+.prov h3{font-size:1.15rem;line-height:1.35}.prov h4{font-size:.92rem;margin:1.1rem 0 .3rem}.prov p{color:var(--muted);line-height:1.7}
+.prov .suits{margin-top:1.1rem;padding-top:.9rem;border-top:1px solid var(--border);color:var(--text)}
+.pv-src{font-size:.86rem;color:var(--muted);line-height:1.7;margin-top:1rem}.pv-src a,.chk a,.prov a,.compare-table caption a{color:var(--primary-dk)}
+.chk{padding-left:1.3rem;display:grid;gap:.6rem;line-height:1.65;color:var(--muted);max-width:760px;margin-top:1rem}
+.next{display:flex;flex-wrap:wrap;gap:.6rem 2rem;padding:1.1rem 6rem;background:#fff;border-bottom:1px solid var(--border)}
+.next a{color:var(--primary-dk);font-weight:600;line-height:1.9}
+#providers,#calculator,#costs{scroll-margin-top:var(--TOTAL)}
+@media(max-width:900px){.prov{grid-template-columns:1fr;gap:2.4rem}.next{padding:1rem 1.5rem;flex-direction:column;gap:.2rem}}
+/* Reform submenu */
+.menu-bar nav .sub-wrap{position:relative;display:flex}
+.menu-bar nav .sub-menu{position:absolute;top:100%;left:0;min-width:240px;background:#fff;border:1px solid var(--border);box-shadow:0 8px 24px rgba(13,50,77,.15);visibility:hidden;opacity:0;transition:opacity .15s}
+.menu-bar nav .sub-wrap:hover .sub-menu,.menu-bar nav .sub-wrap:focus-within .sub-menu{visibility:visible;opacity:1}
+.menu-bar nav .sub-menu a{height:auto;padding:.85rem 1.1rem;letter-spacing:.02em;text-transform:none;font-size:.9rem}
+.menu-bar nav .sub-menu a::after{display:none}
+.menu-bar nav .sub-menu a:hover{background:var(--light)}
+.mob-nav a.mob-sub{padding-left:3.2rem;text-transform:none;letter-spacing:.02em;font-weight:500}
+/* Fit the seven-item menu on laptops and tablets */
+@media(min-width:901px) and (max-width:1480px){.menu-bar{padding:0 1.2rem}.menu-bar nav a{padding:0 .7rem;font-size:.78rem;letter-spacing:.04em}}
+@media(min-width:901px) and (max-width:1200px){.menu-bar .cta-btn{display:none}.menu-bar nav a{padding:0 .5rem}}
+@media(min-width:901px){.menu-bar nav .sub-menu a{padding:.85rem 1.1rem;font-size:.9rem;letter-spacing:.02em}}
+@media(max-width:900px){.menu-bar .cta-btn{display:none}}
+@media(max-width:900px){
+  .rf-hero{grid-template-columns:1fr;min-height:0}
+  .rf-hero-txt{padding:2.6rem 1.5rem;order:2}
+  .rf-hero-img{height:300px}
+  .calc-grid,.who{grid-template-columns:1fr;gap:2.5rem}
+  .calc{padding:1.6rem 1.3rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+
+/* ══════════════════════
+   SIMPLER READING LAYOUT
+══════════════════════ */
+:root{--muted:#3d5366}
+main h2{font-size:2.2rem;font-weight:700}
+main h3,.sub{font-size:1.2rem;line-height:1.35}
+main p,main li,.body-txt,.adv-card p,.calc-eg p,.tbl .compare-table td,.c-sum{font-size:1.05rem;line-height:1.65;font-weight:400}
+main .pv-src,.tbl caption,.c-ends,.src p,.src li,.tbl .compare-table th{font-size:.9rem}
+main .cta-strip-sub{color:rgba(255,255,255,.85)}
+main .rf-kicker{font-weight:600}.adv-card p.amt{font-size:1.6rem;font-weight:800;color:var(--primary)}
+.body-txt a,.plan a{color:var(--primary-dk)}
+.gap,.plan-more{margin-top:1.6rem}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:3rem;margin-top:2.5rem}
+.flow li{position:relative;text-align:center}
+.flow svg{color:var(--primary);margin-bottom:.8rem}
+.flow p{color:var(--muted)}
+.flow li+li::before{content:'→';position:absolute;left:-2.1rem;top:.6rem;font-size:1.8rem;color:var(--peach)}
+.calc-grid{align-items:start}
+.calc-eg h3{margin:1.5rem 0 .3rem}
+#cInc{font:600 1rem 'Inter',sans-serif;color:var(--text);background:var(--light);border:1px solid var(--grey);border-radius:8px;padding:.6rem .7rem}
+.c-refund[hidden]{display:none}
+.opt{font-weight:400;color:var(--muted)}
+main .inc-note{font-size:.9rem;color:var(--muted);margin-top:-.8rem}
+.c-refund{display:flex;justify-content:space-between;gap:1rem;background:#fff6dd;border-radius:8px;padding:.9rem 1rem;font-weight:700}
+.fit{border:1px solid var(--border);border-radius:8px;padding:1.8rem}
+.fit h3{margin-bottom:.9rem}
+.fit.yes{background:#e9f6f1}
+.fit-one{margin-top:2.2rem}
+.fit ul{display:grid;grid-template-columns:1fr 1fr;gap:.6rem 3rem;padding-left:1.2rem;color:var(--muted)}
+.fit li::marker{color:var(--primary)}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:2rem}
+.plan{background:#fff;border:1px solid var(--border);border-radius:8px;padding:1.8rem}
+.plan p{color:var(--muted)}
+.plan .tag{display:inline-block;font-size:.9rem;font-weight:700;border-radius:99px;padding:.2rem .8rem;margin-bottom:.8rem}
+.plan .ok{background:#dff3ea;color:#14563a}.plan .bad{background:#fbe0d8;color:#8a2c14}.plan .mid{background:#fff0c4;color:#674b00}
+.more{margin-top:2rem;border-top:1px solid var(--border)}
+.more>details{border-bottom:1px solid var(--border)}
+.more>details>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:1.3rem 0;font-size:1.2rem;font-weight:700}
+.more>details>summary::-webkit-details-marker{display:none}
+.more>details>summary::after{content:'+';color:var(--primary);font-size:1.6rem;line-height:1}
+.more>details[open]>summary::after{content:'–'}
+.more .in{padding:.4rem 0 2.6rem}
+.more .in>.adv-grid,.more .in>.who,.more .in>.faq{margin-top:.6rem}
+.more .two{grid-template-columns:1fr 1fr;margin:1.6rem 0 0}
+@media(max-width:900px){
+  main h2{font-size:1.8rem}
+  .flow,.plans,.more .two{grid-template-columns:1fr}
+  .flow{gap:3rem}
+  .fit ul{grid-template-columns:1fr}
+  .flow li+li::before{content:'↓';left:0;right:0;top:-2.6rem}
+}
+</style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+
+<!-- ════════ MENU BAR ════════ -->
+<div class="menu-bar">
+  <a href="index.html" class="logo-link"><img src="logo.png" alt="Shri Finance"></a>
+  <nav>
+    <a href="index.html#home">Home</a>
+    <a href="index.html#about">About Us</a>
+    <a href="index.html#services">Services</a>
+    <a href="retirement.html">Pension Plan</a>
+    <div class="sub-wrap"><a href="pension-reform.html" class="active">2027 Reform</a>
+      <div class="sub-menu"><a href="pension-reform.html">Overview and calculator</a><a href="pension-reform.html#providers">Compare providers</a><a href="avd-questions.html">Questions from expats</a></div></div>
+    <a href="index.html#kids">Children&#39;s Plan</a>
+    <a href="index.html#career">Career &amp; Contact</a>
+  </nav>
+  <button class="cta-btn" onclick="window.open('https://calendly.com/contact-shrifinance/new-meeting','_blank')">Book Consultation</button>
+  <div class="ham" id="ham" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+</div>
+<div class="mob-nav" id="mobNav">
+  <a href="index.html#home"     onclick="closeMenu()">Home</a>
+  <a href="index.html#about"    onclick="closeMenu()">About Us</a>
+  <a href="index.html#services" onclick="closeMenu()">Services</a>
+  <a href="retirement.html"     onclick="closeMenu()">Pension Plan</a>
+  <a href="pension-reform.html" onclick="closeMenu()">2027 Reform</a>
+  <a href="pension-reform.html#providers" class="mob-sub" onclick="closeMenu()">Compare providers</a>
+  <a href="avd-questions.html" class="mob-sub" onclick="closeMenu()">Questions from expats</a>
+  <a href="index.html#kids"     onclick="closeMenu()">Children&#39;s Investment Plan</a>
+  <a href="index.html#career"   onclick="closeMenu()">Career &amp; Contact</a>
+</div>
+
+<main>
+<section class="rf-hero">
+  <div class="rf-hero-txt">
+    <p class="rf-kicker">Germany's private pension reform, from 1 January 2027</p>
+    <h1>The state adds up to <em>€540 a year</em> to your pension savings</h1>
+    <ul class="rf-checks">
+      <li>Plus up to €300 a year for each child</li>
+      <li>Start from €30 a month</li>
+      <li>Employees and self-employed people can qualify</li>
+    </ul>
+    <div class="rf-btns"><a href="#calculator" class="btn-white">See what I would get</a></div>
+  </div>
+  <div class="rf-hero-img"><img src="reform-hero.svg" width="1200" height="1000" alt="Illustration of a family beside coin stacks from which a seedling grows into a tree"></div>
+</section>
+
+<section class="section-pad" id="what">
+  <h2>What is it?</h2>
+  <p class="body-txt rf-lead">It is a private pension that you save for yourself, on top of your statutory pension. The state adds money each year, and you may also get a tax refund.</p>
+  <ol class="flow"><li><svg viewBox="0 0 48 48" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="14" width="36" height="24" rx="4"/><path d="M6 21h36M32 30h4"/></svg><h3>You pay in</h3><p>From €30 a month</p></li><li><svg viewBox="0 0 48 48" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 16v16M16 24h16"/></svg><h3>The state adds</h3><p>Up to €540 a year, plus up to €300 per child</p></li><li><svg viewBox="0 0 48 48" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 38h36M9 31l10-10 7 6 13-15M31 12h8v8"/></svg><h3>It is invested</h3><p>In funds or ETFs. The value can go up or down</p></li><li><svg viewBox="0 0 48 48" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 24a18 18 0 0136 0zM24 24v14a4 4 0 01-8 0M24 6V4"/></svg><h3>You get a pension</h3><p>Payouts start between 65 and 70</p></li></ol>
+</section>
+
+<section class="section-pad-alt" id="calculator">
+  <h2>What do I get?</h2>
+  <div class="calc-grid">
+    <div class="calc-eg">
+      <p class="body-txt">Enter your own numbers. You can benefit in two ways:</p>
+      <h3>1. State allowance</h3>
+      <p>The state pays this into your pension contract. You get 50 cents per euro on the first €360 a year, then 25 cents per euro up to €1,800.</p>
+      <h3>2. Extra tax refund</h3>
+      <p>You can deduct what you pay in, plus the allowance, in your tax return. If that saves you more tax than the allowance, you get the difference.</p>
+    </div>
+    <div class="calc">
+      <div>
+        <div class="c-line">
+          <label for="cAmt">Your monthly contribution</label>
+          <span class="c-box">€<input id="cAmt" type="text" inputmode="numeric" autocomplete="off" value="50" aria-describedby="cEnds" style="width:2ch"></span>
+        </div>
+        <input id="cRange" type="range" min="30" max="150" step="1" value="50" aria-label="Your monthly contribution" aria-valuetext="€50 a month" style="margin-top:1.3rem">
+        <div class="c-ends" id="cEnds"><span>€30 minimum</span><span>€150</span></div>
+      </div>
+      <div class="c-line">
+        <span id="cKidsLbl">Children you receive Kindergeld for</span>
+        <div class="c-step" role="group" aria-labelledby="cKidsLbl">
+          <button type="button" id="cLess" aria-label="One child fewer" disabled>−</button>
+          <output id="cKids">0</output>
+          <button type="button" id="cMore" aria-label="One child more">+</button>
+        </div>
+      </div>
+      <div class="c-line">
+        <label for="cInc">Your taxable income per year <span class="opt">(optional)</span></label>
+        <select id="cInc" aria-describedby="cIncNote"><option value="" selected>Prefer not to say</option><option value="20000">€20,000</option><option value="30000">€30,000</option><option value="45000">€45,000</option><option value="60000">€60,000</option><option value="75000">€75,000</option><option value="90000">€90,000 or more</option></select>
+      </div>
+      <p class="inc-note" id="cIncNote">Used only to estimate your tax refund. It is not saved or sent.</p>
+      <hr>
+      <div class="c-line"><span>Goes into your pension each year</span><span class="c-total" id="cTotal">€840</span></div>
+      <div class="c-bar" aria-hidden="true">
+        <span id="bOwn" style="background:#0d324d;width:71.43%"></span><span id="bBase" style="background:#ed865f;width:28.57%"></span><span id="bChild" style="background:#1b8391;width:0"></span>
+      </div>
+      <ul class="c-rows">
+        <li><span class="sw" style="background:#0d324d"></span>Your contribution per year<b id="cOwn">€600</b></li>
+        <li><span class="sw" style="background:#ed865f"></span>+ basic allowance<b id="cBase">€240</b></li>
+        <li><span class="sw" style="background:#1b8391"></span><span>+ child allowance<sup><a href="#n1">1</a></sup></span><b id="cChild">€0</b></li>
+      </ul>
+      <div class="c-refund" id="cRefundRow" hidden><span>Extra tax refund, paid to you<sup><a href="#n3">3</a></sup></span><b id="cRefund">€0</b></div>
+      <div class="c-state">Allowance from the state: <span id="cGrant">€240</span><sup><a href="#n2">2</a></sup></div>
+      <p class="c-sum" id="cSum" aria-live="polite">On your own contribution of <strong>€600</strong> a year, you receive <strong>€240</strong> in basic allowance and <strong>€0</strong> in child allowance. That makes <strong>€840</strong> a year going into your pension.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="fit">
+  <h2>Is it for me?</h2>
+  <p class="body-txt rf-lead">Your passport does not matter. Most employees with German pension insurance qualify, and so do self-employed people who file a tax return here.</p>
+  <div class="fit-one">
+    <div class="fit yes"><h3>A good fit if you</h3><ul>
+      <li>expect to retire in Germany or elsewhere in the EU/EEA</li>
+      <li>can leave the money invested for many years</li>
+      <li>have children you receive Kindergeld (child benefit) for</li>
+      <li>want to start with a small amount</li></ul></div>
+  </div>
+</section>
+
+<section class="section-pad-alt" id="change">
+  <h2>What if my plans change?</h2>
+  <div class="plans">
+    <div class="plan"><p class="tag ok">You keep the support</p><h3>I want to stop paying</h3><p>You can pause at any time, and your money stays invested. You get no allowance for a year in which you pay in less than €120.</p></div>
+    <div class="plan"><p class="tag bad">You repay the support</p><h3>I need the cash</h3><p>If your contract lets you cancel for cash, you repay the allowances and extra tax refunds linked to that money. Tax may be due on the growth, and you could get back less than you paid in.</p></div>
+    <div class="plan"><p class="tag ok">You keep the support</p><h3>I want to buy a home</h3><p>This works if your contract allows it, you live in the home yourself, it is in the EU/EEA and you meet the official rules. The amount is taxed later, in retirement.</p></div>
+    <div class="plan"><p class="tag mid">Depends on where you retire</p><h3>I am moving to India</h3><p>You do not have to cancel when you leave. If you live outside the EU/EEA once payouts start, you repay the support. <a href="avd-questions.html#leaving">See what happens before and after 65</a>.</p></div>
+  </div>
+  <p class="body-txt rf-lead plan-more">You can also move to another provider and keep the support.</p>
+</section>
+
+<div class="cta-strip" id="contact">
+  <div><h2>What next?</h2><p class="cta-strip-sub">Talk to us about your situation, and we will go through the numbers together.</p></div>
+  <div class="cta-strip-btns"><a href="https://calendly.com/contact-shrifinance/new-meeting" target="_blank" rel="noopener" class="btn-white">Contact us for Consultation</a></div>
+</div>
+
+<section class="section-pad" id="details">
+  <h2>More detail, if you want it</h2>
+  <p class="body-txt rf-lead">Open only the topics you need.</p>
+  <div class="more">
+  <details id="allowances"><summary>Allowance amounts in full</summary><div class="in"><div class="adv-grid">
+    <div class="adv-card"><h3>Basic allowance (Grundzulage)</h3><p class="amt">Up to €540 a year</p><p>50 cents for every euro you pay in up to €360 a year, then 25 cents for every euro up to €1,800.</p></div>
+    <div class="adv-card"><h3>Child allowance (Kinderzulage)</h3><p class="amt">Up to €300 per child</p><p>€1 from the state for every €1 you pay in. Paying in €30 a month is enough for the full amount. It goes to one parent.</p></div>
+    <div class="adv-card"><h3>Starter bonus for under-25s</h3><p class="amt">€200 once</p><p>Added to your basic allowance if you are under 25 at the start of the contribution year.</p></div>
+  </div>
+  <div class="tbl" tabindex="0" role="region" aria-label="State allowance by monthly contribution">
+    <table class="compare-table num">
+      <thead><tr><th>You pay per month</th><th>You pay per year</th><th>State adds, no children</th><th>State adds, 1 child</th><th>State adds, 2 children</th></tr></thead>
+      <tbody>
+        <tr><td>€30</td><td>€360</td><td>€180</td><td>€480</td><td>€780</td></tr>
+        <tr><td>€50</td><td>€600</td><td>€240</td><td>€540</td><td>€840</td></tr>
+        <tr><td>€100</td><td>€1,200</td><td>€390</td><td>€690</td><td>€990</td></tr>
+        <tr><td>€150</td><td>€1,800</td><td>€540</td><td>€840</td><td>€1,140</td></tr>
+      </tbody>
+      <caption>Our calculation from the rates in sections 84 and 85 of the Income Tax Act (EStG), as amended from 2027. Starter bonus and tax savings not included.</caption>
+    </table>
+  </div>
+  <h3 class="sub">Possible tax saving on top</h3>
+  <p class="body-txt rf-lead">You can declare up to €1,800 of your own contributions, plus the allowances, as special expenses in your tax return. The tax office checks automatically whether that saves you more than the allowances. If it does, you receive the difference.</p></div></details>
+  <details id="who"><summary>Who qualifies</summary><div class="in"><div class="who">
+    <div><h3>Usually eligible</h3><ul>
+      <li>Employees and apprentices with compulsory statutory pension insurance</li>
+      <li>Self-employed people, freelancers and business owners who file a tax return (new)</li>
+      <li>Compulsory members of professional pension schemes, such as doctors and lawyers, once they consent to data sharing (new)</li>
+      <li>Civil servants, judges and soldiers, once they consent to data sharing</li>
+      <li>Parents during the three-year child-raising period</li>
+      <li>Spouses of an eligible person, with their own contract and at least €120 a year. Their basic allowance is capped at €175</li>
+    </ul></div>
+    <div><h3>Not directly eligible</h3><ul>
+      <li>People insured voluntarily in the statutory pension who meet none of the other criteria</li>
+      <li>Mini-jobbers who opted out of pension insurance</li>
+      <li>People already drawing a full old-age pension who meet none of the other criteria</li>
+    </ul></div>
+  </div></div></details>
+  <details id="products"><summary>The three product types</summary><div class="in"><div class="adv-grid">
+    <div class="adv-card"><h3>Pension depot (Altersvorsorgedepot)</h3><p>Invests in funds, including ETFs, with no guarantee. It offers the highest return potential, and its value can fall.</p></div>
+    <div class="adv-card"><h3>Standard product (Standarddepot)</h3><p>A simpler depot with two preset funds. Your money moves into the lower-risk fund as retirement approaches, unless you choose otherwise. It has no guarantee.</p></div>
+    <div class="adv-card"><h3>Guarantee product (Garantieprodukt)</h3><p>At least 80% or 100% of your contributions and allowances are guaranteed at the start of the payout phase. Returns may be lower in exchange.</p></div>
+  </div></div></details>
+  <details id="costs"><summary>What it costs</summary><div class="in"><p class="body-txt rf-lead">Providers set their own prices, but the law limits some charges and requires others to be disclosed. These are the rules in the Federal Law Gazette.</p>
+  <div class="tbl" tabindex="0" role="region" aria-label="Cost rules">
+    <table class="compare-table wrap">
+      <thead><tr><th>Cost</th><th>Legal rule from 2027</th></tr></thead>
+      <tbody>
+        <tr><td>Standard product (Standarddepot)</td><td>Total effective costs of no more than 1.0% a year</td></tr>
+        <tr><td>Other pension depots and guarantee products</td><td>No cap on effective costs, but the provider must calculate them and show them in the product information sheet</td></tr>
+        <tr><td>Acquisition and sales costs</td><td>Spread evenly over the whole savings phase, unless charged as a percentage of contributions and allowances</td></tr>
+        <tr><td>Leaving a provider in the first 5 years</td><td>The old provider may charge up to €150</td></tr>
+        <tr><td>Leaving a provider after 5 years</td><td>Free of charge</td></tr>
+        <tr><td>Joining a new provider</td><td>One-off administration fee of up to €150. No acquisition costs may be charged on the subsidised capital you bring with you</td></tr>
+        <tr><td>Costs during the payout phase</td><td>Must be disclosed to you in writing beforehand. You do not owe costs that were not disclosed</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h3 class="sub">Why the cost figure matters</h3>
+  <p class="body-txt rf-lead">Effective costs show how much your yearly return falls because of charges. With a 9% return before costs and 1.0% effective costs, you keep 8%. Over decades, the gap adds up.</p>
+  <div class="tbl" tabindex="0" role="region" aria-label="Effect of costs over 30 years">
+    <table class="compare-table num">
+      <thead><tr><th>Effective costs per year</th><th>Return after costs</th><th>Value after 30 years</th></tr></thead>
+      <tbody>
+        <tr><td>0.5%</td><td>8.5%</td><td>about €154,800</td></tr>
+        <tr><td>1.0%</td><td>8.0%</td><td>about €140,900</td></tr>
+        <tr><td>2.0%</td><td>7.0%</td><td>about €116,900</td></tr>
+      </tbody>
+      <caption>Our illustration: €100 a month in total for 30 years (€36,000 paid in), with an assumed constant 9% return before costs, before tax and inflation. 9% is an optimistic assumption, not a forecast. Real returns vary and losses are possible.</caption>
+    </table>
+  </div>
+  <p class="note"><strong>Check whether the capped standard product is on sale yet.</strong> Official sources differ. The Finance Ministry's FAQ of 25 November 2026 says it is not available from January yet. The <a href="https://www.bzst.de/SharedDocs/Downloads/DE/Zertifizierungsstelle/liste_aller_erteilten_zertifikate_PDF.pdf?__blob=publicationFile" target="_blank" rel="noopener">Federal Central Tax Office's list</a> shows many standard products certified from 1 January 2027. The publicly run version still needs a regulation.</p></div></details>
+  <details id="providers"><summary>How to choose a provider</summary><div class="in"><p class="body-txt rf-lead">Look for a provider that lets you change your ETFs at minimal cost and has been in the industry for more than 100 years.</p>
+
+  <h3 class="sub">Drawbacks by type of provider</h3>
+  <p class="body-txt rf-lead">Brokers, fund companies and insurers differ in how freely you can act and in what protects you if the company fails.</p>
+  <div class="prov">
+    <div><h3>Banks and online brokers</h3>
+      <h4>Flexibility drawbacks</h4><p>You can only pick from the provider's own list, and some offer just the two-fund standard product. If your provider has no lifelong pension, you need to move to an insurer when payouts start.</p>
+      <h4>Stability drawbacks</h4><p>There is no guarantee, so market losses are yours. Fund units belong to you if the bank fails. If units are missing, compensation covers 90% of the claim, up to €20,000.</p>
+      <p class="suits"><strong>May suit you if</strong> you want to choose ETFs yourself and can sit through market falls.</p></div>
+    <div><h3>Fund companies</h3>
+      <h4>Flexibility drawbacks</h4><p>The choice may centre on the company's own funds, so check the fund list. For a lifelong pension you may also have to switch to an insurer.</p>
+      <h4>Stability drawbacks</h4><p>The funds can lose value. Fund assets are not liable for the company's debts. If it loses the right to manage a fund, the custodian bank winds the fund up or passes it to another manager, so you may not stay invested as planned.</p>
+      <p class="suits"><strong>May suit you if</strong> you want a managed fund solution from one company.</p></div>
+    <div><h3>Insurers</h3>
+      <h4>Flexibility drawbacks</h4><p>Check for acquisition costs, which reduce your return and are spread over the savings phase. A guarantee limits how much can go into shares. Once a lifelong pension has started, you cannot simply take the money out.</p>
+      <h4>Stability drawbacks</h4><p>A guarantee is only as strong as the insurer. Life insurers licensed in Germany must belong to a protection fund that takes over contracts, but guaranteed benefits can be cut by up to 5%. The regulator can also stop payouts for a time.</p>
+      <p class="suits"><strong>May suit you if</strong> a guarantee or an income for life matters more to you than the highest return.</p></div>
+  </div>
+  <p class="pv-src">Sources: <a href="https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/einlagensicherung-anlegerentschaedigung/einlagensicherung-anlegerentschaedigung_node.html" target="_blank" rel="noopener">BaFin on investor protection</a> · Investment Code <a href="https://www.gesetze-im-internet.de/kagb/__93.html" target="_blank" rel="noopener">s. 93</a> and <a href="https://www.gesetze-im-internet.de/kagb/__100.html" target="_blank" rel="noopener">s. 100</a> · Insurance Supervision Act <a href="https://www.gesetze-im-internet.de/vag_2016/__221.html" target="_blank" rel="noopener">s. 221</a>, <a href="https://www.gesetze-im-internet.de/vag_2016/__222.html" target="_blank" rel="noopener">s. 222</a> and <a href="https://www.gesetze-im-internet.de/vag_2016/__314.html" target="_blank" rel="noopener">s. 314</a>. The "may suit you" lines are our view.</p>
+
+  <h3 class="sub">Check a provider's stability yourself</h3>
+  <ol class="chk">
+    <li>Check how long the company has offered investments or pensions, and whether it has managed payouts to retired customers.</li>
+    <li>Look the company up in <a href="https://portal.mvp.bafin.de/database/InstInfo/" target="_blank" rel="noopener">BaFin's company database</a> to see whether and how it is supervised.</li>
+    <li>For an insurer, read its yearly <a href="https://www.gesetze-im-internet.de/vag_2016/__40.html" target="_blank" rel="noopener">solvency report</a>. It must say whether the company met its capital requirements.</li>
+    <li>Ask which country's protection scheme applies. This matters most if the company is based outside Germany.</li>
+    <li>Remember that certification confirms the legal conditions only. It says nothing about financial strength.</li>
+  </ol>
+  <p class="note"><strong>You are not tied to your first choice.</strong> You can switch with three months' notice to the end of a quarter. The old provider may charge up to €150 in the first five years and nothing after that. The new one may charge up to €150.</p></div></details>
+  <details id="payout"><summary>How the pension is paid out</summary><div class="in">
+    <p class="body-txt rf-lead">Payouts start between 65 and 70, or earlier if you already receive a statutory old-age pension. You can take up to 30% at the start. The rest is paid in one of two ways. Not every provider offers both, but you can change provider when payouts start.</p>
+    <div class="adv-grid two">
+      <div class="adv-card"><h3>Pension for life</h3><p>You are paid every month until you die, however long you live. Payments then stop, unless you agreed a guaranteed period of 10 or 20 years for your family.</p></div>
+      <div class="adv-card"><h3>Payout plan</h3><p>You are paid every month until at least 85, or longer if you agree it. Then the money is used up. If you die earlier, your family inherits what is left, but the state support on it usually has to be repaid.</p></div>
+    </div>
+    <h3 class="sub">Example: €100,000 at age 65, payout plan</h3>
+    <div class="tbl" tabindex="0" role="region" aria-label="Monthly payout by end age"><table class="compare-table num"><thead><tr><th>Paid until</th><th>Per month, nothing taken at the start</th><th>Per month after taking €30,000</th></tr></thead><tbody>
+      <tr><td>Age 85</td><td>about €417</td><td>about €292</td></tr><tr><td>Age 90</td><td>about €333</td><td>about €233</td></tr><tr><td>Age 95</td><td>about €278</td><td>about €194</td></tr></tbody>
+      <caption>Our calculation before tax: the balance divided by the number of months, with no further growth or costs. Your provider may start with a lower amount.</caption></table></div>
+    <p class="body-txt rf-lead gap">Payouts are taxed at your personal rate in that year. The lump sum is taxed too, so taking it in a year with little other income can save tax.</p>
+    <h3 class="sub">Ask the provider</h3>
+    <ol class="chk">
+      <li>In a payout plan, how is the monthly amount worked out, and how often is it recalculated?</li>
+      <li>Does the money stay invested during the payout plan, and in which funds?</li>
+      <li>For a lifelong pension, which pension factor (the rate that turns savings into a monthly pension) applies today, and can it still change?</li>
+    </ol>
+    <p class="pv-src"><a href="avd-questions.html#ask">See all the questions to ask before you sign</a></p>
+  </div></details>
+  <details id="faq"><summary>Other common questions</summary><div class="in"><div class="faq">
+    <details><summary>What changes with the reform?</summary><div class="ans">
+      <p>From 2027, subsidised pension contracts can invest fully in funds or ETFs. The old requirement to guarantee 100% of contributions no longer applies to every contract.</p>
+      <p>Allowances now follow what you pay in, instead of depending on a minimum contribution based on your income. More people qualify, including the self-employed.</p></div></details>
+    <details><summary>Is the reform final?</summary><div class="ans"><p>Yes. The law was published in the Federal Law Gazette on 29 May 2026, and the new support rules apply from 1 January 2027. The regulation for the publicly run standard product had not been issued by the ministry's update of 25 November 2026. A future parliament can still change the law.</p></div></details>
+    <details><summary>When can I start?</summary><div class="ans"><p>Providers can offer the new contracts from <strong>1 January 2027</strong>. Ask your provider when its products go on sale.</p></div></details>
+    <details><summary>How much can I pay in?</summary><div class="ans"><ul>
+      <li><strong>Starting amount:</strong> €30 a month, or €360 a year. By law, you need at least €120 a year to get an allowance</li>
+      <li><strong>Subsidised:</strong> up to €1,800 a year, or €150 a month</li>
+      <li><strong>Maximum per contract:</strong> €6,840 a year. Anything above €1,800 earns no extra allowance</li></ul>
+      <p>You can pay into two new certified contracts at most. A third is not subsidised.</p></div></details>
+    <details><summary>How is the pension taxed?</summary><div class="ans">
+      <p>While you save, gains inside the contract are not taxed. Payouts from subsidised contributions, allowances and their gains are then fully taxed at your personal rate, which is often lower in retirement.</p>
+      <p>Later tax can use up some or all of the advantage, depending on your situation. If you are compulsorily insured in statutory health insurance, payouts are free of health and long-term care contributions.</p></div></details>
+    <details><summary>What happens if I die?</summary><div class="ans">
+      <p>Remaining savings can be inherited, but the state support usually has to be repaid. A surviving spouse can transfer the savings to their own pension contract without deductions.</p>
+      <p>A lifelong pension ends at death, unless you agreed a guaranteed payment period of 10 or 20 years.</p></div></details>
+    <details><summary>What should I do with my Riester contract?</summary><div class="ans">
+      <p>You do not have to cancel it. You have three options:</p>
+      <ul><li>Continue with the old allowances</li><li>Keep the contract and switch only to the new allowances</li><li>Transfer your savings to a new contract, which may involve costs</li></ul>
+      <p>Switching to the new allowances cannot be undone. Signing a new contract from 2027 also moves your existing Riester contracts to the new rules.</p></div></details>
+  </div></div></details>
+  </div>
+  <p class="body-txt rf-lead gap">Living in Germany as an expat? <a href="avd-questions.html">Read our answers to questions from expats</a>.</p>
+</section>
+
+<!-- ════════════════════ NOTES & SOURCES ════════════════════ -->
+<section class="section-pad-alt">
+  <div class="src">
+    <h2>Notes and sources</h2>
+    <ol>
+      <li id="n1">Child allowance: 100% of your own contribution, up to €300 per child per year, for one parent and only for children for whom Kindergeld is granted.</li>
+      <li id="n2">Example calculation under the law applying from 2027, for a directly eligible person. The starter bonus is not included. Your actual support depends on your circumstances.</li>
+      <li id="n3">Our estimate for a single person, using the 2026 income tax rates in section 32a EStG, without solidarity surcharge or church tax. Rates for 2027 may differ. Married couples filing together will get a different result.</li>
+    </ol>
+    <p>Official sources, in German:</p>
+    <ul>
+      <li><a href="https://www.recht.bund.de/bgbl/1/2026/156/VO.html" target="_blank" rel="noopener">Federal Law Gazette 2026 I No. 156: Altersvorsorgereformgesetz</a>, published 29 May 2026</li>
+      <li><a href="https://www.bundesfinanzministerium.de/Content/DE/FAQ/reform-der-privaten-altersvorsorge.html" target="_blank" rel="noopener">Federal Ministry of Finance: questions and answers on the reform</a>, 25 November 2026</li>
+      <li><a href="https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072" target="_blank" rel="noopener">Federal Government: private pension reform</a>, 16 November 2026</li>
+    </ul>
+    <p>Repayment and home rules: Income Tax Act <a href="https://www.gesetze-im-internet.de/estg/__93.html" target="_blank" rel="noopener">s. 93</a>, <a href="https://www.gesetze-im-internet.de/estg/__92a.html" target="_blank" rel="noopener">s. 92a</a> and <a href="https://www.gesetze-im-internet.de/estg/__95.html" target="_blank" rel="noopener">s. 95</a>.</p>
+    <p>Last checked on 26 December 2026. This page is general information, not tax, legal or investment advice. Shri Finance is not a government body.</p>
+  </div>
+</section>
+</main>
+
+<!-- ════════════════════ FOOTER ════════════════════ -->
+<footer>
+  <div class="ft-grid">
+    <div>
+      <div class="ft-logo"><a href="index.html"><img src="logo.png" alt="Shri Finance" style="background:#fff;padding:4px 8px;border-radius:4px"></a></div>
+      <p class="ft-q">"Empowering your future,<br>securing your dreams."</p>
+      <div class="socials">
+        <a href="https://www.facebook.com/profile.php?id=61571341702623" target="_blank" rel="noopener" class="soc">f</a>
+        <a href="https://www.instagram.com/shrifinancialservices_official" target="_blank" rel="noopener" class="soc">ig</a>
+      </div>
+    </div>
+    <div class="ft-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="index.html#services">Investment Planning</a></li>
+        <li><a href="index.html#services">Wealth Management</a></li>
+        <li><a href="retirement.html">Retirement Planning</a></li>
+        <li><a href="pension-reform.html">2027 Pension Reform</a></li>
+        <li><a href="avd-questions.html">Pension Depot Questions</a></li>
+        <li><a href="index.html#services">Health Insurance</a></li>
+        <li><a href="index.html#kids">Children&#39;s Plans</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#about">About Us</a></li>
+        <li><a href="index.html#career">Careers</a></li>
+        <li><a href="index.html#career">Contact</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-small">
+    <p>The information on these pension reform pages is for documentation and general information only. It comes with no guarantee that it is complete, correct or up to date, and it is not tax, legal or investment advice. The official German texts and your contract documents always apply. Investments can lose value.</p>
+    <p>Official sources: <a href="https://www.recht.bund.de/bgbl/1/2026/156/VO.html" target="_blank" rel="noopener">Reform law (Federal Law Gazette)</a> · <a href="https://www.bundesfinanzministerium.de/Content/DE/FAQ/reform-der-privaten-altersvorsorge.html" target="_blank" rel="noopener">Federal Ministry of Finance</a> · <a href="https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072" target="_blank" rel="noopener">Federal Government</a> · <a href="https://www.bzst.de/SharedDocs/Downloads/DE/Zertifizierungsstelle/liste_aller_erteilten_zertifikate_PDF.pdf?__blob=publicationFile" target="_blank" rel="noopener">Certified contracts (BZSt)</a> · <a href="https://www.bafin.de/" target="_blank" rel="noopener">BaFin</a></p>
+  </div>
+  <div class="ft-bot">
+    <p class="ft-copy">&#169; 2025 Shri Finance. All rights reserved. Financial advisory services subject to applicable regulations.</p>
+    <div class="ft-leg"><a href="privacy-policy.html">Privacy Policy</a></div>
+  </div>
+</footer>
+
+<!-- ════════════════════ SOCIAL SIDEBAR ════════════════════ -->
+<div class="social-sidebar">
+  <a href="https://www.facebook.com/profile.php?id=61571341702623" target="_blank" rel="noopener" class="ss-btn fb" title="Facebook">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+    <span class="ss-lbl">Facebook</span>
+  </a>
+  <a href="https://www.instagram.com/shrifinancialservices_official?igsh=MTl0c280czY2NDUzdg%3D%3D&utm_source=qr" target="_blank" rel="noopener" class="ss-btn ig" title="Instagram">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+    <span class="ss-lbl">Instagram</span>
+  </a>
+</div>
+
+<script>
+/* Mobile menu */
+function toggleMenu(){document.getElementById('mobNav').classList.toggle('open');}
+function closeMenu(){document.getElementById('mobNav').classList.remove('open');}
+
+/* Allowance calculator */
+(function(){
+  var MIN=30,MAX=150,MAX_KIDS=10;
+  var $=function(id){return document.getElementById(id);};
+  var amt=$('cAmt'),range=$('cRange'),less=$('cLess'),more=$('cMore');
+  var euro=function(n){return '€'+Math.round(n).toLocaleString('en-GB');};
+  var clamp=function(n,a,b){return Math.min(Math.max(n,a),b);};
+  var still=window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* Rates: sections 84, 85 and 86 EStG as amended from 2027 */
+  function calculate(monthly,kids){
+    var own=monthly*12;
+    var base=own<120?0:own<=360?own*.5:180+(own-360)*.25;
+    var child=own<120?0:Math.min(own,300)*kids;
+    return {own:own,base:base,child:child,grant:base+child,total:own+base+child};
+  }
+
+  /* Section 32a EStG, 2026 rates, single person */
+  function tax(x){
+    x=Math.floor(x);var y=(x-12348)/1e4,z=(x-17799)/1e4;
+    return Math.floor(x<=12348?0:x<=17799?(914.51*y+1400)*y:x<=69878?(173.1*z+2397)*z+1034.87:x<=277825?.42*x-11135.63:.45*x-19470.38);
+  }
+  function refund(r){
+    var inc=Number($('cInc').value);
+    return Math.max(0,tax(inc)-tax(inc-Math.min(r.own,1800)-r.grant)-r.grant);
+  }
+
+  var monthly=50,kids=0;            // chosen values
+  var shown={m:50,k:0},frame=null;  // values currently drawn
+
+  function draw(){
+    var r=calculate(shown.m,shown.k);
+    $('cTotal').textContent=euro(r.total);
+    $('cOwn').textContent=euro(r.own);
+    $('cBase').textContent=euro(r.base);
+    $('cChild').textContent=euro(r.child);
+    $('cGrant').textContent=euro(r.grant);
+    $('bOwn').style.width=r.own/r.total*100+'%';
+    $('bBase').style.width=r.base/r.total*100+'%';
+    $('bChild').style.width=r.child/r.total*100+'%';
+    var m=Math.round(shown.m),p=(m-MIN)/(MAX-MIN)*100;
+    range.value=m;
+    range.style.background='linear-gradient(to right,#1b8391 '+p+'%,#cfe4e6 '+p+'%)';
+  }
+
+  function update(animateAmount){
+    var r=calculate(monthly,kids),s='<strong>',e='</strong>';
+    var inc=$('cInc').value,back=inc?refund(r):0;
+    $('cRefundRow').hidden=!inc;
+    $('cRefund').textContent=back?'about '+euro(back):'€0';
+    $('cKids').textContent=kids;
+    less.disabled=kids<=0; more.disabled=kids>=MAX_KIDS;
+    range.setAttribute('aria-valuetext',euro(monthly)+' a month');
+    $('cSum').innerHTML='On your own contribution of '+s+euro(r.own)+e+' a year, you receive '+s+euro(r.base)+e+' in basic allowance and '+s+euro(r.child)+e+' in child allowance. That makes '+s+euro(r.total)+e+' a year going into your pension.'+(!inc?'':back?' You also get about '+s+euro(back)+e+' back in tax.':' At this income, the allowance is worth more than the tax deduction, so there is no extra refund.');
+    cancelAnimationFrame(frame);
+    if(!animateAmount)shown.m=monthly;
+    if(still.matches){shown={m:monthly,k:kids};draw();return;}
+    var from={m:shown.m,k:shown.k},start=null;
+    draw();
+    if(from.m===monthly&&from.k===kids)return;
+    frame=requestAnimationFrame(function step(now){
+      if(start===null)start=now;
+      var t=Math.min((now-start)/400,1),q=1-Math.pow(1-t,3);
+      shown={m:from.m+(monthly-from.m)*q,k:from.k+(kids-from.k)*q};
+      draw();
+      if(t<1)frame=requestAnimationFrame(step);
+    });
+  }
+
+  function setText(v){amt.value=v;amt.style.width=Math.max(String(v).length,1)+'ch';}
+  function commit(){
+    monthly=amt.value===''?monthly:clamp(Number(amt.value),MIN,MAX);
+    setText(monthly);update(true);
+  }
+  range.addEventListener('input',function(){monthly=Number(range.value);setText(monthly);update(false);});
+  amt.addEventListener('input',function(){
+    var v=amt.value.replace(/\D/g,'').slice(0,3);
+    setText(v);
+    if(v!==''&&+v>=MIN&&+v<=MAX){monthly=+v;update(true);}
+  });
+  amt.addEventListener('blur',commit);
+  amt.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();commit();}});
+  less.addEventListener('click',function(){kids=clamp(kids-1,0,MAX_KIDS);update(true);});
+  more.addEventListener('click',function(){kids=clamp(kids+1,0,MAX_KIDS);update(true);});
+  $('cInc').addEventListener('change',function(){update(false);});
+  setText(50);update(false);
+})();
+
+/* Open a detail section when a link points to it */
+(function(){
+  function show(){
+    var el=location.hash&&document.getElementById(location.hash.slice(1));
+    var d=el&&el.closest('details');
+    if(d){d.open=true;el.scrollIntoView();}
+  }
+  window.addEventListener('hashchange',show);show();
+})();
+</script>
+</body>
+</html>
