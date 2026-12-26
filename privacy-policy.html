@@ -90,9 +90,10 @@ footer{background:var(--secondary);padding:3rem 4rem 2rem}
 .social-sidebar{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:500;display:flex;flex-direction:column;border-radius:4px 0 0 4px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,0.15)}
 .ss-btn{display:flex;align-items:center;justify-content:center;width:46px;height:48px;text-decoration:none;transition:width .3s cubic-bezier(.4,0,.2,1);overflow:hidden;gap:0}
 .ss-btn.fb{background:#1877f2}.ss-btn.ig{background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
-.ss-btn:hover{width:136px;justify-content:flex-start;padding-left:12px;gap:10px}
-.ss-lbl{font-family:'Inter',sans-serif;font-size:.85rem;font-weight:700;color:#fff;white-space:nowrap;opacity:0;transition:opacity .2s .1s;letter-spacing:.04em;pointer-events:none}
-.ss-btn:hover .ss-lbl{opacity:1}
+.ss-btn svg{width:22px;height:22px;flex-shrink:0}
+.ss-btn.fb svg{fill:#fff}
+.ss-btn:hover{width:140px;padding:0 14px;gap:10px}.ss-btn:hover .ss-lbl{max-width:120px;margin-left:2px}
+.ss-lbl{font-family:'Inter',sans-serif;font-size:.85rem;font-weight:700;color:#fff;white-space:nowrap;max-width:0;overflow:hidden;transition:max-width .28s cubic-bezier(.4,0,.2,1),margin .28s;letter-spacing:.04em}
 /* Responsive */
 @media(max-width:900px){
   .ft-grid{grid-template-columns:1fr 1fr}
@@ -108,6 +109,19 @@ footer{background:var(--secondary);padding:3rem 4rem 2rem}
   .pp-hero{padding:2.5rem 1.2rem 2rem}
   .social-sidebar{display:none}
 }
+/* Reform submenu */
+.menu-bar nav .sub-wrap{position:relative;display:flex}
+.menu-bar nav .sub-menu{position:absolute;top:100%;left:0;min-width:240px;background:#fff;border:1px solid var(--border);box-shadow:0 8px 24px rgba(13,50,77,.15);visibility:hidden;opacity:0;transition:opacity .15s}
+.menu-bar nav .sub-wrap:hover .sub-menu,.menu-bar nav .sub-wrap:focus-within .sub-menu{visibility:visible;opacity:1}
+.menu-bar nav .sub-menu a{height:auto;padding:.85rem 1.1rem;letter-spacing:.02em;text-transform:none;font-size:.9rem}
+.menu-bar nav .sub-menu a::after{display:none}
+.menu-bar nav .sub-menu a:hover{background:var(--light)}
+.mob-nav a.mob-sub{padding-left:3.2rem;text-transform:none;letter-spacing:.02em;font-weight:500}
+/* Fit the seven-item menu on laptops and tablets */
+@media(min-width:901px) and (max-width:1480px){.menu-bar{padding:0 1.2rem}.menu-bar nav a{padding:0 .7rem;font-size:.78rem;letter-spacing:.04em}}
+@media(min-width:901px) and (max-width:1200px){.menu-bar .cta-btn{display:none}.menu-bar nav a{padding:0 .5rem}}
+@media(max-width:900px){.menu-bar .cta-btn{display:none}}
+@media(min-width:901px){.menu-bar nav .sub-menu a{padding:.85rem 1.1rem;font-size:.9rem;letter-spacing:.02em}}
 </style>
 </head>
 <body>
@@ -116,9 +130,12 @@ footer{background:var(--secondary);padding:3rem 4rem 2rem}
 <div class="menu-bar">
   <a href="index.html" class="logo-link"><img src="logo.png" alt="Shri Finance"></a>
   <nav>
-    <a href="index.html">Home</a>
+    <a href="index.html#home">Home</a>
     <a href="index.html#about">About Us</a>
     <a href="index.html#services">Services</a>
+    <a href="retirement.html">Pension Plan</a>
+    <div class="sub-wrap"><a href="pension-reform.html">2027 Reform</a>
+      <div class="sub-menu"><a href="pension-reform.html">Overview and calculator</a><a href="pension-reform.html#providers">Compare providers</a><a href="avd-questions.html">Questions from expats</a></div></div>
     <a href="index.html#kids">Children&#39;s Plan</a>
     <a href="index.html#career">Career &amp; Contact</a>
   </nav>
@@ -126,11 +143,15 @@ footer{background:var(--secondary);padding:3rem 4rem 2rem}
   <div class="ham" onclick="toggleMenu()"><span></span><span></span><span></span></div>
 </div>
 <div class="mob-nav" id="mobNav">
-  <a href="index.html" onclick="closeMenu()">Home</a>
-  <a href="index.html#about" onclick="closeMenu()">About Us</a>
+  <a href="index.html#home"     onclick="closeMenu()">Home</a>
+  <a href="index.html#about"    onclick="closeMenu()">About Us</a>
   <a href="index.html#services" onclick="closeMenu()">Services</a>
-  <a href="index.html#kids" onclick="closeMenu()">Children&#39;s Plan</a>
-  <a href="index.html#career" onclick="closeMenu()">Career &amp; Contact</a>
+  <a href="retirement.html"     onclick="closeMenu()">Pension Plan</a>
+  <a href="pension-reform.html" onclick="closeMenu()">2027 Reform</a>
+  <a href="pension-reform.html#providers" class="mob-sub" onclick="closeMenu()">Compare providers</a>
+  <a href="avd-questions.html" class="mob-sub" onclick="closeMenu()">Questions from expats</a>
+  <a href="index.html#kids"     onclick="closeMenu()">Children&#39;s Investment Plan</a>
+  <a href="index.html#career"   onclick="closeMenu()">Career &amp; Contact</a>
 </div>
 
 <!-- HERO BAND -->
@@ -147,7 +168,7 @@ footer{background:var(--secondary);padding:3rem 4rem 2rem}
 <!-- CONTENT -->
 <div class="pp-wrap">
 
-  <div class="pp-updated">&#128197; Zuletzt aktualisiert &mdash; Last updated: 2025</div>
+  <div class="pp-updated">&#128197; Zuletzt aktualisiert &mdash; Last updated: December 2026</div>
 
   <div class="pp-intro-box">
     <p>Der Schutz Ihrer persönlichen Daten ist uns ein besonderes Anliegen. The protection of your personal data is of particular importance to us. Die Nutzung unserer Webseite ist grundsätzlich ohne Angabe personenbezogener Daten möglich. Your data will not be passed on to third parties without your express consent.</p>
@@ -164,7 +185,7 @@ footer{background:var(--secondary);padding:3rem 4rem 2rem}
     <div class="pp-contact-card">
       <div class="ico">&#128100;</div>
       <div>
-        <h3>Shri Finance &mdash; Shri Finance</h3>
+        <h3>Shri Finance</h3>
         <p>E-Mail: <a href="mailto:contact@shrifinance.de">contact@shrifinance.de</a></p>
       </div>
     </div>
@@ -285,12 +306,12 @@ footer{background:var(--secondary);padding:3rem 4rem 2rem}
 
 <!-- SOCIAL SIDEBAR -->
 <div class="social-sidebar">
-  <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="ss-btn fb" title="Facebook">
-    <svg viewBox="0 0 24 24" width="22" height="22" xmlns="http://www.w3.org/2000/svg" fill="#ffffff"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+  <a href="https://www.facebook.com/profile.php?id=61571341702623" target="_blank" rel="noopener" class="ss-btn fb" title="Facebook">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
     <span class="ss-lbl">Facebook</span>
   </a>
-  <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="ss-btn ig" title="Instagram">
-    <svg viewBox="0 0 24 24" width="22" height="22" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+  <a href="https://www.instagram.com/shrifinancialservices_official?igsh=MTl0c280czY2NDUzdg%3D%3D&utm_source=qr" target="_blank" rel="noopener" class="ss-btn ig" title="Instagram">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
     <span class="ss-lbl">Instagram</span>
   </a>
 </div>
